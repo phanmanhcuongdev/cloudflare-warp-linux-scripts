@@ -1,11 +1,11 @@
-# VPN-Warp-Cloudfare
+# cloudflare-warp-linux-scripts
 
 Script cai dat va dieu khien Cloudflare WARP VPN cho Ubuntu Desktop va Arch Linux.
 
 ## Cach dung nhanh
 
 ```bash
-cd ~/VPN-Warp-Cloudfare
+cd ~/cloudflare-warp-linux-scripts
 ./install.sh
 ./vpn-on.sh
 ./vpn-off.sh

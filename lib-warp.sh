@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PROJECT_NAME="VPN-Warp-Cloudfare"
+PROJECT_NAME="cloudflare-warp-linux-scripts"
 TRACE_URL="https://www.cloudflare.com/cdn-cgi/trace"
 
 die() {
